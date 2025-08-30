@@ -1,0 +1,87 @@
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Federal SAI-311\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\SegundoSemestre\Santa C#\Semana04\ProgramaBobo\ProgramaBobo\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\SegundoSemestre\Santa C#\Bim01Semana05\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.Cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csprojResolveAssemblyReference.cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Segundo Semestre\Santa C#\Bim02Semana09 Manha\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.Cache
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csprojResolveAssemblyReference.cache
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\Asenjo\Documents\Computador - Casa\Apostilas\2016\Segundo Semestre\Santa C# noite\Bim02Aula03\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.Cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csprojResolveAssemblyReference.cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.Cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Segundo Semestre\Santa C# noite\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim01Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\SegundoSemestre\Santa C#\Bim02Aula09\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula04\Parte II Thread\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe.config
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.exe
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\bin\Debug\ProgramaBobo.pdb
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.AssemblyReference.cache
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.SuggestedBindingRedirects.cache
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Form1.resources
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.Properties.Resources.resources
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.GenerateResource.cache
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.exe
+C:\Users\unisanta\Desktop\ProgramaBobo\ProgramaBobo\obj\x86\Debug\ProgramaBobo.pdb
